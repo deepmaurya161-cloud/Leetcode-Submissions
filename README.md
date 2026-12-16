@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0059-spiral-matrix-ii) |
+| [0274-h-index](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0274-h-index) |
 ## Matrix
 |  |
 | ------- |
@@ -13,4 +14,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0059-spiral-matrix-ii) |
+## Sorting
+|  |
+| ------- |
+| [0274-h-index](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0274-h-index) |
+## Counting Sort
+|  |
+| ------- |
+| [0274-h-index](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0274-h-index) |
 <!---LeetCode Topics End-->
