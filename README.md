@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0059-spiral-matrix-ii) |
 | [0274-h-index](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0274-h-index) |
+| [0455-assign-cookies](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0455-assign-cookies) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Matrix
 |  |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0274-h-index](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0274-h-index) |
+| [0455-assign-cookies](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0455-assign-cookies) |
 ## Counting Sort
 |  |
 | ------- |
@@ -27,4 +29,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Two Pointers
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0455-assign-cookies) |
+## Greedy
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0455-assign-cookies) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
