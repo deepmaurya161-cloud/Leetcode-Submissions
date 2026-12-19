@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0059-spiral-matrix-ii) |
 | [0274-h-index](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0274-h-index) |
 | [0455-assign-cookies](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0455-assign-cookies) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Matrix
 |  |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0455-assign-cookies) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Greedy
 |  |
 | ------- |
@@ -41,4 +43,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0455-assign-cookies) |
+## String
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
