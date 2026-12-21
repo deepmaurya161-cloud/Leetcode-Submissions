@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0059-spiral-matrix-ii) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0274-h-index](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0274-h-index) |
 | [0455-assign-cookies](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0455-assign-cookies) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0455-assign-cookies](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0455-assign-cookies) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Greedy
@@ -47,4 +49,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Binary Search
+|  |
+| ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 <!---LeetCode Topics End-->
