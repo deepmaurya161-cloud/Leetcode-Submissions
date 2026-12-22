@@ -23,10 +23,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0274-h-index](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0274-h-index) |
 | [0455-assign-cookies](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0455-assign-cookies) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting Sort
 |  |
 | ------- |
 | [0274-h-index](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0274-h-index) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Enumeration
 |  |
 | ------- |
@@ -41,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0455-assign-cookies) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quicksort
 |  |
 | ------- |
@@ -49,8 +52,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Binary Search
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Hash Table
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
