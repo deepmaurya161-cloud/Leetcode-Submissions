@@ -67,4 +67,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/2262-total-appeal-of-a-string) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
