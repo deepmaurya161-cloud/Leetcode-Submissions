@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0274-h-index](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0274-h-index) |
 | [0455-assign-cookies](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0455-assign-cookies) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3842-toggle-light-bulbs](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Matrix
 |  |
@@ -18,12 +19,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0059-spiral-matrix-ii) |
+| [3842-toggle-light-bulbs](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
 | [0274-h-index](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0274-h-index) |
 | [0455-assign-cookies](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0455-assign-cookies) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/3842-toggle-light-bulbs) |
 ## Counting Sort
 |  |
 | ------- |
@@ -63,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
