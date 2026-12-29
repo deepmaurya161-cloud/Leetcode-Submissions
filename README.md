@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0223-rectangle-area](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0223-rectangle-area) |
 | [0319-bulb-switcher](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0672-bulb-switcher-ii) |
 | [3894-traffic-signal-color](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/3894-traffic-signal-color) |
@@ -95,4 +96,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0672-bulb-switcher-ii) |
+## Geometry
+|  |
+| ------- |
+| [0223-rectangle-area](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0223-rectangle-area) |
 <!---LeetCode Topics End-->
