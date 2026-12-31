@@ -100,4 +100,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0223-rectangle-area](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/0223-rectangle-area) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/deepmaurya161-cloud/Leetcode-Submissions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
